@@ -5,6 +5,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [1.7.1] - 2026-12-07
+
 ### Changed
 - Documentation and code comments now call CWS by its SDK name, Crestron Web Scripting.
 - `PathMap` keeps the build machine's folder paths out of `CwsDebug.dll`.
